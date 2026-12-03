@@ -6,5 +6,6 @@ readme = "README.md"
 requires-python = ">=3.13"
 
 dependencies = [
+    "streamlit>=1.68.0",
     "youtube-transcript-api>=1.2.5",
 ]

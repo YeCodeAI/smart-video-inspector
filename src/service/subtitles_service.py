@@ -21,7 +21,7 @@ class GetSubtitles:
     them into a single, cleaned-up string.
     """
 
-    def get_subtitles(self, url: str, lang: List[str]):
+    def get_subtitles(self, url: str, lang: List[str]) -> str:
         """
         Retrieves and cleans subtitles from a YouTube video link
 
